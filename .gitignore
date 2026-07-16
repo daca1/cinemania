@@ -1,0 +1,6 @@
+# Build artifacts
+prog
+prog.exe
+*.o
+*.obj
+.DS_Store
